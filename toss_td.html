@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>박세미 | 토스증권 HR Coordinator (Talent Development) 포트폴리오</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --brand:#3182F6;
+  --brand-soft:#E8F3FF;
+  --ink:#191F28;
+  --sub:#4E5968;
+  --line:#E5E8EB;
+  --bg:#FFFFFF;
+  --panel:#F2F4F6;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root{--brand:#4D9BFF;--brand-soft:#17263D;--ink:#EDEEF2;--sub:#A3A6AF;--line:#2C2E35;--bg:#121317;--panel:#1A1B20;color-scheme:dark}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;font-size:16px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+p{margin:0}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;height:56px;gap:16px}
+.bar b{font-weight:700;letter-spacing:-0.01em}
+.bar nav{display:flex;gap:18px;font-size:14px;color:var(--sub);overflow-x:auto;white-space:nowrap}
+.bar nav a{text-decoration:none}
+.bar nav a:hover,.bar nav a:focus-visible{color:var(--brand)}
+
+/* hero */
+.hero{padding:88px 0 56px}
+.hero .for{font-size:15px;font-weight:600;color:var(--brand);margin-bottom:20px}
+.hero h1{font-size:clamp(34px,5.6vw,60px);line-height:1.22;letter-spacing:-0.035em;font-weight:800;margin:0 0 28px;max-width:16ch}
+.hero .lead{font-size:18px;color:var(--sub);max-width:42em}
+.ctx{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,280px));border-top:2px solid var(--ink)}
+.ctx div{padding:18px 18px 4px 0}
+.ctx dt{font-size:13px;color:var(--sub)}
+.ctx dd{margin:4px 0 0;font-size:22px;font-weight:700;letter-spacing:-0.02em}
+.ctx-note{font-size:14px;color:var(--sub);margin-top:14px}
+
+/* area */
+.area{padding:72px 0;border-top:1px solid var(--line)}
+.area-head{display:grid;grid-template-columns:280px 1fr;gap:40px;margin-bottom:8px}
+.area-head h2{font-size:28px;letter-spacing:-0.02em;margin:0;line-height:1.3}
+.area-head h2 small{display:block;font-size:14px;font-weight:600;color:var(--brand);letter-spacing:0;margin-bottom:6px}
+.area-head .jd{color:var(--sub);font-size:15px;padding-top:30px}
+
+.case{display:grid;grid-template-columns:280px 1fr;gap:40px;padding:40px 0 0}
+.case + .case{margin-top:24px;border-top:1px dashed var(--line)}
+.case aside .metric{font-size:30px;font-weight:800;color:var(--brand);letter-spacing:-0.03em;line-height:1.2}
+.case aside .metric-t{font-size:14px;color:var(--sub);margin-top:6px}
+.extra{margin-top:28px;padding:16px 20px;background:var(--panel);border-radius:10px;font-size:15px;color:var(--sub)}
+.case aside .metric-t:first-child{font-size:16px;font-weight:700;color:var(--brand)}
+.study{margin-top:40px;max-width:720px}
+.study h3{font-size:19px;margin:0 0 8px;letter-spacing:-0.01em}
+.study p{color:var(--sub)}
+.case h3{font-size:21px;letter-spacing:-0.02em;line-height:1.45;margin:0 0 18px}
+.steps{display:grid;grid-template-columns:76px 1fr;row-gap:14px;column-gap:12px}
+.steps dt{font-size:14px;font-weight:700;color:var(--brand);padding-top:2px}
+.steps dd{margin:0;color:var(--ink)}
+figure{margin:24px 0 0}
+figure video{width:100%;border-radius:10px;display:block;background:var(--panel)}
+figure img{width:100%;max-width:100%;border-radius:10px;display:block;background:var(--panel)}
+figcaption{font-size:13px;color:var(--sub);margin-top:8px}
+
+/* how */
+.how{padding:72px 0;border-top:1px solid var(--line)}
+.how figure{margin-top:28px}
+.how h2{font-size:28px;letter-spacing:-0.02em;margin:0 0 28px}
+.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.how-grid div{background:var(--panel);border-radius:12px;padding:24px}
+.how-grid h3{font-size:17px;margin:0 0 8px;letter-spacing:-0.01em}
+.how-grid p{font-size:15px;color:var(--sub)}
+.how-grid.two{grid-template-columns:repeat(2,1fr)}
+
+/* closing */
+.end{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:96px 0 112px;background:#111216;color:#fff}
+.end .wrap{position:relative;z-index:1;width:100%}
+.mosaic{position:absolute;inset:0;pointer-events:none}
+.mosaic i{position:absolute;display:block;background:#333D4B;border-radius:50%;opacity:0;transform:scale(.2) translateY(40%);transition:opacity .4s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.mosaic i.on{opacity:1;transform:scale(1.5)}
+.end{transition:background-color .6s ease}
+.end.full{background:#191F28}
+.end h2{font-size:clamp(26px,3.8vw,40px);letter-spacing:-0.025em;line-height:1.36;margin:0 0 24px;max-width:24ch;color:#fff}
+.end p{color:rgba(255,255,255,.86);max-width:44em}
+.js .rise{opacity:0;transform:translateY(56px);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.js .rise.up{opacity:1;transform:none}
+.contact{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px 28px;font-weight:600}
+.contact a{text-decoration:none;border-bottom:1.5px solid rgba(255,255,255,.7);color:#fff}
+
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:4px}
+
+@media (max-width:820px){
+  .area-head,.case{grid-template-columns:1fr;gap:12px}
+  .area-head .jd{padding-top:0}
+  .ctx{grid-template-columns:1fr 1fr}
+  .how-grid,.how-grid.two{grid-template-columns:1fr}
+  .bar nav{display:none}
+  .hero{padding:56px 0 40px}
+  .area,.how{padding:56px 0}
+  .how .area-head{margin-bottom:0}
+  .steps{grid-template-columns:1fr;row-gap:4px}
+  .steps dd{margin-bottom:12px}
+}
+
+/* ---- 그래프와 애니메이션 ---- */
+:root{--seg:#C9E0FD}
+@media (prefers-color-scheme:dark){:root{--seg:#24406A}}
+.viz,.result{margin:22px 0 4px;padding:20px 22px;background:var(--panel);border-radius:16px}
+.result{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0;background:none}
+.result>div{background:var(--panel);border-radius:16px;padding:18px 20px}
+.result span{display:block;font-size:13px;font-weight:600;color:var(--sub)}
+.result b{display:block;font-size:26px;color:var(--brand);letter-spacing:-0.02em;line-height:1.3;margin-top:4px}
+.result b s{color:var(--sub);font-size:16px;font-weight:500;margin-right:4px}
+.result small{display:block;font-size:13px;color:var(--sub)}
+.viz .row{display:grid;grid-template-columns:3.4em 1fr auto;gap:12px;align-items:center;margin:0 0 12px;font-size:13px;font-weight:600;color:var(--sub)}
+.viz .row.wide{grid-template-columns:3.4em 1fr}
+.viz .row b{font-size:14px;color:var(--ink);white-space:nowrap}
+.viz .row b.on{color:var(--brand)}
+.vcap{font-size:12.5px;color:var(--sub);margin-top:4px!important}
+.hbar{height:16px;border-radius:5px;background:var(--bg);overflow:hidden;display:flex}
+.hbar i{display:block;height:100%;background:var(--sub);opacity:.55}
+.hbar i.on{background:var(--brand);opacity:1}
+.hbar i.on2{background:var(--brand);opacity:.35}
+.dots{display:flex;flex-wrap:wrap;gap:5px}
+.dots i{width:11px;height:11px;border-radius:50%;background:var(--sub);opacity:.55}
+.dots i.lt{opacity:.25}
+.dots i.on{background:var(--brand);opacity:1}
+.dots.big{display:grid;grid-template-columns:repeat(25,1fr);gap:6px}
+.dots.big i{width:auto;height:auto;aspect-ratio:1}
+.sq{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;max-width:260px}
+.sq i{aspect-ratio:1;border-radius:4px;background:var(--bg)}
+.sq i.bad{background:var(--sub);opacity:.7}
+.sq.after i.bad{background:var(--brand);opacity:1}
+.chain{list-style:none;margin:0;padding:0}
+.chain li{position:relative;padding:8px 0 8px 24px;font-size:15px;line-height:1.55}
+.chain li::before{content:"";position:absolute;left:3px;top:16px;width:9px;height:9px;border-radius:50%;background:var(--brand)}
+.chain li::after{content:"";position:absolute;left:7px;top:29px;bottom:-8px;width:1px;background:var(--line)}
+.chain li:last-child::after{display:none}
+.chain li b{display:block;font-size:13px;color:var(--brand)}
+.names{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.bub{background:var(--bg);border-radius:16px 16px 16px 4px;padding:10px 16px;font-weight:700;color:var(--sub);font-size:17px}
+.bub.now{background:var(--brand);color:#fff;border-radius:16px 16px 4px 16px}
+.names em{font-style:normal;font-size:13px;color:var(--sub)}
+.yr{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:end;height:200px}
+.yr div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:13px;color:var(--sub);font-weight:600}
+.yr b{font-size:15px;margin-bottom:6px;color:var(--ink)}
+.yr i{display:block;width:100%;max-width:56px;border-radius:8px 8px 3px 3px;background:var(--sub);opacity:.5;margin-bottom:8px}
+.yr .on i{background:var(--brand);opacity:1}
+.yr .on b{color:var(--brand)}
+.tl-row{display:grid;grid-template-columns:2.4em 1fr;align-items:center;gap:10px;margin:0 0 18px}
+.tl-row>span{font-size:13px;font-weight:600;color:var(--sub)}
+.tl-bar{position:relative;display:flex;height:24px;background:var(--bg);border-radius:6px}
+.seg{height:100%;flex:none}
+.seg.hq{background:var(--ink);min-width:5px;border-radius:2px}
+.seg.fd{background:var(--seg)}
+.seg.range,.hatch{background:repeating-linear-gradient(-45deg,var(--seg) 0 5px,var(--panel) 5px 10px)}
+.flag{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--brand)}
+.flag b{position:absolute;left:8px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:12px;color:var(--brand);font-weight:700}
+.flag.flag-r b{left:auto;right:8px}
+.tl-scale{position:relative;height:1.2em;font-size:11px;color:var(--sub);margin:-8px 0 12px calc(2.4em + 10px)}
+.tl-scale span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.tl-scale span:first-child{transform:none}
+.tl-scale span:last-child{transform:translateX(-100%)}
+.tl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--sub)}
+.tl-legend i{display:inline-block;width:12px;height:10px;margin-right:6px;vertical-align:-1px;border-radius:2px}
+
+/* 스크롤에 따라: 닿기 전엔 바닥에, 닿으면 제자리, 지나가면 천장으로 */
+.js .anim .pop{transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .6s ease;transition-delay:calc(var(--i,0) * 45ms)}
+.js .anim.below .pop{transform:translateY(48px);opacity:0}
+.js .anim.above .pop{transform:translateY(-48px);opacity:0}
+.js .anim .grow-y{transform-origin:bottom;transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .6s;transition-delay:calc(var(--i,0) * 90ms)}
+.js .anim.below .grow-y{transform:scaleY(0)}
+.js .anim.above .grow-y{transform:translateY(-60px) scaleY(.2);opacity:0}
+.js .anim .grow-x{transform-origin:left;transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .6s;transition-delay:calc(var(--i,0) * 90ms)}
+.js .anim.below .grow-x{transform:translateY(24px) scaleX(0)}
+.js .anim.above .grow-x{transform:translateY(-24px) scaleX(0);opacity:0}
+
+/* 제목 글자 나타나기 */
+.rv .w{display:inline-block;white-space:nowrap}
+.rv .ch{display:inline-block;opacity:0;filter:blur(6px);transform:translateY(.12em);transition:opacity .45s ease,filter .45s ease,transform .45s ease;transition-delay:calc(var(--i) * 26ms);white-space:pre}
+.rv.in .ch{opacity:1;filter:none;transform:none}
+
+@media (max-width:820px){
+  .result{grid-template-columns:1fr}
+  .dots.big{gap:4px}
+  .yr{height:170px;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .rise{opacity:1;transform:none;transition:none}
+  .mosaic i{opacity:1;transform:scale(1.5);transition:none}
+  .end{background:#191F28}
+  .js .anim .pop,.js .anim .grow-y,.js .anim .grow-x{transition:none!important;transform:none!important;opacity:revert!important}
+  .rv .ch{opacity:1;filter:none;transform:none;transition:none}
+}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700}
+.ctx{grid-template-columns:repeat(3,minmax(0,1fr));max-width:860px}
+@media (max-width:820px){.ctx{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <b>박세미</b>
+    <nav aria-label="섹션">
+      <a href="#track">수료 관리</a>
+      <a href="#program">육성 프로그램</a>
+      <a href="#engage">몰입 아이디어</a>
+      <a href="#content">콘텐츠·카피</a>
+      <a href="#how">일하는 방식</a>
+      <a href="#contact">연락처</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="for">토스증권 HR Coordinator (Talent Development) 지원</p>
+    <h1>운영은 끝까지 챙기고, 안내는 이야기로 바꿉니다.</h1>
+    <p class="lead">테라로사 교육서비스팀에서 신입 온보딩, 직무 교육, 전 매장 점장·부점장 교육을 운영해 왔습니다. 명단을 받는 날부터 수료 결과가 명부에 쌓이는 날까지 직접 챙기고, 팀원들이 먼저 찾아오도록 교육 안내를 이야기로 바꿉니다.</p>
+    <dl class="ctx">
+      <div><dt>직접 교육하고 평가한 신입</dt><dd>739명</dd></div>
+      <div><dt>신입 교육 사이클</dt><dd>월 2회</dd></div>
+      <div><dt>금요일 커피 평가 세션</dt><dd>매주 20~30명</dd></div>
+    </dl>
+    <p class="ctx-note">아래 사례는 공고의 '합류하면 함께할 업무' 순서로 정리했습니다.</p>
+  </div>
+</section>
+
+<!-- 01 수료 관리 -->
+<section class="area" id="track">
+  <div class="wrap">
+    <div class="area-head">
+      <h2><small>01 필수 교육 운영</small>대상자 안내부터 최종 수료까지</h2>
+      <p class="jd">법정의무교육 및 연내 필수 교육의 대상자 안내부터 이수 현황 트래킹, 최종 수료 관리까지 전 과정을 꼼꼼하게 책임지고 운영해요.</p>
+    </div>
+
+    <article class="case">
+      <aside>
+        <div class="metric">739명</div>
+        <div class="metric-t">2022년부터 직접 교육하고 평가한 신입. 모든 교육 이력을 하나의 엑셀 명부로 관리</div>
+      </aside>
+      <div>
+        <h3>교육을 받은 모든 인원을 하나의 명부로 관리합니다</h3>
+        <dl class="steps">
+          <dt>안내</dt><dd>인사팀이 채용을 마치면 출근 첫날 웰커밍부터 교육팀이 맡습니다. 신규 입사 명단은 교육 3일 전에 확정되기 때문에, 명단이 들어오는 순간 바로 움직일 수 있도록 반복 업무를 미리 구조로 만들어 뒀습니다. 이름과 소속이 들어간 명찰은 명단과 조직도만 넣으면 엑셀 양식에서 자동으로 나옵니다.</dd>
+          <dt>트래킹</dt><dd>교육팀에 합류한 뒤 교육을 받은 모든 인원이 언제 어떤 교육을 받았고 어떤 결과를 얻었는지 하나의 엑셀 명부에 기록합니다. 필수 교육의 이수율과 교육 사이의 간격도 이 명부에서 계산합니다.</dd>
+          <dt>수료</dt><dd>입문 교육부터 직무 교육, 커핑, 리더 교육까지 구성원의 연차에 맞춰 이어지는 교육을 기수별로 운영하고, 수료 결과를 명부에 쌓습니다.</dd>
+        </dl>
+        <div class="viz anim" aria-label="연도별 직접 교육한 신입. 2022년 74명, 2023년 75명, 2024년 100명, 2025년 210명, 2026년 280명. 누적 739명.">
+          <div class="yr"><div aria-hidden="true"><b class="pop" style="--i:2">74</b><i class="grow-y" style="height:26%;--i:0"></i>2022</div><div aria-hidden="true"><b class="pop" style="--i:3">75</b><i class="grow-y" style="height:27%;--i:1"></i>2023</div><div aria-hidden="true"><b class="pop" style="--i:4">100</b><i class="grow-y" style="height:36%;--i:2"></i>2024</div><div class="on" aria-hidden="true"><b class="pop" style="--i:5">210</b><i class="grow-y" style="height:75%;--i:3"></i>2025</div><div class="on" aria-hidden="true"><b class="pop" style="--i:6">280</b><i class="grow-y" style="height:100%;--i:4"></i>2026</div></div>
+          <p class="vcap">직접 교육하고 평가한 신입 인원이에요. 파란 막대가 교육 사이클을 월 2회로 늘린 뒤예요.</p>
+        </div>
+        <div class="viz anim" aria-label="테라로사 교육 이력. 입사 입문 교육, 1개월 뒤 직무 교육 1, 이어서 직무 교육 2, 1년차 커핑 초급, 2년차 커핑 중급과 기기장비, 3년차 해외 연수와 커핑 고급, 이후 리더 교육.">
+          <ol class="chain" aria-hidden="true">
+            <li class="pop" style="--i:0"><b>입사</b>입문 교육 3일</li>
+            <li class="pop" style="--i:1"><b>1개월</b>직무 교육 1 (3일, 전 과정 직접 강의)</li>
+            <li class="pop" style="--i:2"><b>이후</b>직무 교육 2 (2일)</li>
+            <li class="pop" style="--i:3"><b>1~3년차</b>커핑 초급·중급·고급, 기기장비 교육, 해외 커피 연수</li>
+            <li class="pop" style="--i:4"><b>리더</b>점장·부점장 분기 교육</li>
+          </ol>
+          <p class="vcap">명부에는 이 순서대로 누가 어디까지 수료했는지가 쌓여요.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <div class="metric">당일</div>
+        <div class="metric-t">시험과 서베이 결과 정리. 다음 날에서 단축</div>
+      </aside>
+      <div>
+        <h3>종이로 보던 시험을, 웹앱으로 채점까지 자동화했습니다</h3>
+        <dl class="steps">
+          <dt>과제</dt><dd>필기시험은 종이로 걷어 채점하고 스캔해 보관했고, 서베이도 따로 옮겨 적어야 했습니다. 현장 구성원에게는 회사 PC도 없었습니다.</dd>
+          <dt>실행</dt><dd>개인 휴대폰으로 접속하는 온보딩 웹앱을 AI로 직접 만들었습니다. 종이로 보던 시험은 웹앱으로 진행해 채점까지 자동화했고, 서베이는 응답과 동시에 데이터로 쌓이게 했습니다.</dd>
+          <dt>변화</dt><dd>다음 날 정리하던 시험과 서베이 결과가 이제 교육 당일 나옵니다. 추가 비용은 들지 않았습니다.</dd>
+        </dl>
+        <div class="result anim" aria-label="결과 정리 시점 다음 날에서 당일로, 제작 비용 0원.">
+          <div class="pop" style="--i:0"><span>시험·서베이 결과 정리</span><b><s>다음 날</s> 당일</b><small>종이 채점에서 자동 집계로</small></div>
+          <div class="pop" style="--i:1"><span>웹앱 제작 비용</span><b>0원</b><small>개인 휴대폰으로 접속</small></div>
+        </div>
+        <figure class="media" data-img="webapp" hidden>
+          <img alt="현장 직원이 휴대폰으로 접속하는 온보딩 웹앱 화면">
+          <figcaption>이름을 넣으면 화면 곳곳에서 불러 주고, 과정을 마칠 때마다 진행률이 차오릅니다. 마지막엔 필기시험과 설문이 이어지고, 응답은 바로 데이터로 쌓입니다.</figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 02 육성 프로그램 -->
+<section class="area" id="program">
+  <div class="wrap">
+    <div class="area-head">
+      <h2><small>02 육성 프로그램 운영</small>일정, 강사, 환경, 만족도까지</h2>
+      <p class="jd">직무 전문성 강화 및 리더십 교육 등 사내 육성 프로그램(일정 조율, 사내외 강사 커뮤니케이션, 교육 환경 세팅, 만족도 조사 및 데이터 분석)이 차질 없이 운영되도록 실무를 담당해요.</p>
+    </div>
+
+    <article class="case">
+      <aside>
+        <div class="metric">4개 분야</div>
+        <div class="metric-t">분기마다 전 매장 점장·부점장 교육. 주제마다 가장 잘 아는 사람을 강사로 연결</div>
+      </aside>
+      <div>
+        <h3>주제마다, 그 주제를 가장 잘 아는 사람을 연결합니다</h3>
+        <dl class="steps">
+          <dt>강사</dt><dd>리더십은 자격을 갖춘 외부 강사에게, 커피 품질은 사내 커피연구소에, 매장 손익은 영업기획팀에, 응급처치는 인근 소방서에 요청했습니다. 불만 고객 응대 세션은 제가 직접 진행합니다.</dd>
+          <dt>환경</dt><dd>강사마다 일정과 준비물을 맞추고 교육장을 세팅하며, 교육이 끝나면 리더들이 함께 식사할 수 있도록 자리까지 예약합니다.</dd>
+          <dt>주제</dt><dd>회사의 목표가 영업이익이라는 숫자로 바뀌자 점장들은 매장의 매출과 비용, 인건비까지 책임지게 됐습니다. "다른 부서와 일할 때 무엇이 가장 어려운가요?"라고 묻자 매출 분석 자료의 용어와 숫자가 어렵다는 답이 돌아왔고, 영업기획팀에 요청해 P&amp;L 교육을 열었습니다. 사무실에서 면접자가 쓰러져 직원이 CPR을 한 일이 있었을 때는 소방서에 요청해 CPR 교육을 넣었습니다.</dd>
+          <dt>설문</dt><dd>교육 후에는 다음에 받고 싶은 교육과 앞으로 되고 싶은 리더를 묻고, 그 답을 다음 분기 주제의 출발점으로 삼습니다. "내 리더십이 오래된 방식이라는 걸 깨달았다"는 답이 기억에 남습니다.</dd>
+        </dl>
+        <div class="viz anim" aria-label="리더 교육 강사 연결. 리더십은 외부 강사, 커피 품질은 커피연구소와 QC 담당자, 매장 손익은 영업기획팀, 응급처치는 소방서.">
+          <div class="chips" aria-hidden="true">
+            <span class="pop" style="--i:0">리더십 · 외부 강사</span>
+            <span class="pop" style="--i:1">커피 품질 · 커피연구소, QC 담당자</span>
+            <span class="pop" style="--i:2">매장 손익 · 영업기획팀</span>
+            <span class="pop" style="--i:3">응급처치 · 소방서</span>
+          </div>
+        </div>
+        <figure class="media" data-img="leader" hidden>
+          <img alt="점장과 부점장 교육 현장. 강사가 화면 앞에서 설명하고 참석자들이 앉아서 듣고 있다">
+          <figcaption>점장과 부점장 분기 교육 현장입니다.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <div class="metric">약 70% → 약 30%</div>
+        <div class="metric-t">품질 점검 C등급 이하 매장 비율</div>
+      </aside>
+      <div>
+        <h3>결과를 보고, 다음 회차의 강사를 바꿨습니다</h3>
+        <dl class="steps">
+          <dt>발견</dt><dd>리더 품질 교육의 결과는 품질팀이 분기마다 하는 QSC 점검으로 확인했습니다. 그런데 교육 직후에도 같은 항목에서 감점이 반복됐습니다. 교육은 커피 맛을 다뤘는데, 점검은 숫자로 하고 있었기 때문입니다.</dd>
+          <dt>개선</dt><dd>다음 회차부터는 실제로 점검하는 QC 담당자에게 자주 감점되는 항목을 직접 교육해 달라고 요청했습니다.</dd>
+        </dl>
+        <div class="viz anim" aria-label="품질 C등급 이하 매장 비율. 전 약 70%, 후 약 30%.">
+          <div class="row" aria-hidden="true"><span>전</span><div class="sq"><i class="pop bad" style="--i:0"></i><i class="pop bad" style="--i:1"></i><i class="pop bad" style="--i:2"></i><i class="pop bad" style="--i:3"></i><i class="pop bad" style="--i:4"></i><i class="pop bad" style="--i:5"></i><i class="pop bad" style="--i:6"></i><i class="pop" style="--i:7"></i><i class="pop" style="--i:8"></i><i class="pop" style="--i:9"></i></div><b>약 70%</b></div>
+          <div class="row" aria-hidden="true"><span>후</span><div class="sq after"><i class="pop bad" style="--i:10"></i><i class="pop bad" style="--i:11"></i><i class="pop bad" style="--i:12"></i><i class="pop" style="--i:13"></i><i class="pop" style="--i:14"></i><i class="pop" style="--i:15"></i><i class="pop" style="--i:16"></i><i class="pop" style="--i:17"></i><i class="pop" style="--i:18"></i><i class="pop" style="--i:19"></i></div><b class="on">약 30%</b></div>
+          <p class="vcap">칸 하나가 매장의 10%, 색칠된 칸이 품질 C등급 이하 매장이에요.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <div class="metric">4시간 → 30분</div>
+        <div class="metric-t">기수별 평가표 작성 시간</div>
+      </aside>
+      <div>
+        <h3>만족도 조사의 답으로, 직무 교육의 평가 방식을 바꿨습니다</h3>
+        <dl class="steps">
+          <dt>조사</dt><dd>점장 교육 시간에 신입 직무 교육의 효과와 개선점을 물었습니다. 신입은 실습 테스트에서 긴장해 실력을 보여주지 못하고, 현장에는 연습할 시간도 봐줄 사람도 부족하다는 답이 나왔습니다.</dd>
+          <dt>개선</dt><dd>이론을 줄이고 실습을 늘렸고, 교육이 끝난 뒤에도 볼 수 있는 실습 영상을 직접 만들어 배포했습니다. 실습 테스트는 없애고, 교육생이 실습 중 받은 피드백을 직접 기록하는 실습 기록노트 웹앱을 만들어 기록이 엑셀 평가표로 자동 변환되게 했습니다.</dd>
+        </dl>
+        <div class="viz anim" aria-label="평가표 작성 시간 전 4시간, 후 검증까지 30분.">
+          <div class="row" aria-hidden="true"><span>전</span><div class="hbar"><i class="grow-x" style="width:100%"></i></div><b>4시간</b></div>
+          <div class="row" aria-hidden="true"><span>후</span><div class="hbar"><i class="grow-x on" style="width:12.5%;--i:3"></i></div><b class="on">30분</b></div>
+          <p class="vcap">기수마다 평가표를 쓰는 데 걸린 시간이에요.</p>
+        </div>
+        <figure class="media" data-img="feedbacknote-student" hidden>
+          <img alt="실습 기록노트 교육생 화면. 출석 체크, 메뉴별 피드백 기록, 연습 중과 교정됨으로 나뉜 모아보기">
+          <figcaption>실습 기록노트 교육생 화면입니다. 받은 피드백을 메뉴와 항목별로 남기고, 고쳐지면 스스로 '교정됨'을 체크합니다.</figcaption>
+        </figure>
+        <figure class="media" data-img="feedbacknote-teacher" hidden>
+          <img alt="실습 기록노트 강사 화면. 기수별 출석, 피드백, 사진, 만족도 제출 현황">
+          <figcaption>강사 화면입니다. 출석, 피드백, 사진, 만족도가 기수별로 한곳에 모입니다.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <div class="metric">100명 → 210명</div>
+        <div class="metric-t">연간 교육 인원. 현장 독립까지 최대 1년 → 평균 4개월</div>
+      </aside>
+      <div>
+        <h3>기수가 두 배로 늘어도, 운영이 끊기지 않게</h3>
+        <dl class="steps">
+          <dt>제안</dt><dd>회사가 매장을 30곳에서 45곳으로 늘리기로 하면서 한 해 200명의 신입이 필요해졌습니다. 회사의 방향성에 맞춰 본사 교육을 3일, 3일, 2일로 나누고 교육 사이클을 월 1회에서 2회로 늘리자고 먼저 제안했습니다. 교육팀, 특히 제 운영 업무가 두 배가 되는 안이었습니다.</dd>
+          <dt>설득</dt><dd>개편된 교육 일정을 현장 리더들이 따르지 않았습니다. 가장 늦게 따르던 리더부터 1:1로 만나 설득했고, 하루 단위까지 정한 촘촘한 일정이 매장마다 다른 상황을 담지 못한다는 목소리를 반영해 큰 범위와 순서만 남기도록 설계를 고쳤습니다.</dd>
+          <dt>약속</dt><dd>부족하면 제가 직접 매장에 가서 추가 교육을 하겠다고 약속했고, 요청은 한 번 왔습니다. 다녀온 뒤 그 리더는 가장 협조적인 파트너가 됐습니다. 늘어난 운영은 지금도 제가 직접 맡고 있습니다.</dd>
+        </dl>
+        <div class="viz anim tl" aria-label="온보딩 구조 전후. 전에는 본사 4일, 현장 3~4개월, 본사 8일, 현장 3~8개월로 길면 1년. 후에는 본사 3일, 현장 1개월, 본사 3일, 현장 1개월, 본사 2일이고 평균 4개월에 독립.">
+          <div class="tl-row" aria-hidden="true"><span>전</span>
+            <div class="tl-bar">
+              <i class="seg hq grow-x" style="width:1.1%;--i:0"></i><i class="seg fd grow-x" style="width:25%;--i:1"></i><i class="seg range grow-x" style="width:8.3%;--i:2"></i><i class="seg hq grow-x" style="width:2.2%;--i:3"></i><i class="seg fd grow-x" style="width:25%;--i:4"></i><i class="seg range grow-x" style="width:38.4%;--i:5"></i>
+              <span class="flag flag-r pop" style="left:99.5%;--i:7"><b>길면 1년</b></span>
+            </div>
+          </div>
+          <div class="tl-row" aria-hidden="true"><span>후</span>
+            <div class="tl-bar">
+              <i class="seg hq grow-x" style="width:.8%;--i:2"></i><i class="seg fd grow-x" style="width:8.3%;--i:3"></i><i class="seg hq grow-x" style="width:.8%;--i:4"></i><i class="seg fd grow-x" style="width:8.3%;--i:5"></i><i class="seg hq grow-x" style="width:.6%;--i:6"></i>
+              <span class="flag pop" style="left:33.3%;--i:8"><b>평균 4개월에 독립</b></span>
+            </div>
+          </div>
+          <div class="tl-scale" aria-hidden="true"><span style="left:0%">0</span><span style="left:25%">3개월</span><span style="left:50%">6개월</span><span style="left:75%">9개월</span><span style="left:100%">12개월</span></div>
+          <div class="tl-legend" aria-hidden="true"><span><i style="background:var(--ink)"></i>본사 교육</span><span><i style="background:var(--seg)"></i>현장</span><span><i class="hatch"></i>사람마다 달랐던 기간</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 03 몰입 아이디어 -->
+<section class="area" id="engage">
+  <div class="wrap">
+    <div class="area-head">
+      <h2><small>03 몰입 아이디어</small>어떻게 하면 더 재미있게 몰입할까</h2>
+      <p class="jd">단순한 매뉴얼 수행에 머무르지 않고, "어떻게 하면 팀원들이 더 재미있게 몰입할까?"를 고민하며 새로운 교육 포맷이나 참여 유도 아이디어를 자유롭게 제안하고 실행해요.</p>
+    </div>
+
+    <article class="case">
+      <aside>
+        <div class="metric">매주 20~30명</div>
+        <div class="metric-t">자발 참여 커피 평가 세션. 임원진 전원 참석</div>
+      </aside>
+      <div>
+        <h3>세션의 시작을, 커피의 기원 이야기로 알립니다</h3>
+        <dl class="steps">
+          <dt>설계</dt><dd>판매 중인 커피를 본사 구성원과 함께 맛보는 금요일 커피 평가 세션을 맡으면서 처음부터 다시 설계했습니다. 참여는 자율로 하고, 앉아서 듣는 대신 서서 맛보는 방식으로 바꿨습니다. 블렌딩의 상세가 공개되지 않아 설명할 거리가 부족했을 때는, 구매팀에 요청해 로스팅 날짜별 생두 구성(농장과 수확 시기)을 받아 이야기로 풀었습니다.</dd>
+          <dt>칼디의 종</dt><dd>커피는 에티오피아의 목동 칼디가 종을 쳐도 돌아오지 않는 염소들을 찾아 나섰다가 발견했다고 전해집니다. 이 이야기를 빌려 세션 시작을 알리는 '칼디의 종'을 만들었습니다. 홍보 포스터는 AI와 피그마로 직접 만들었습니다.</dd>
+          <dt>기록</dt><dd>참여자들은 직접 만든 평가 기록 웹앱에 각자의 평가를 남깁니다. 취합해서 분석하려는 용도가 아니라, 한 사람 한 사람이 자기 감각이 자라는 걸 보게 하려는 장치입니다.</dd>
+          <dt>변화</dt><dd>세션 밖에서 커피 평가를 따로 공부해 오는 임원이 생겼고, 개인 평가용 스푼을 사 온 분도 있습니다. 새 구성원이 오면 오래 참여한 임원이 먼저 설명해 줍니다.</dd>
+        </dl>
+        <div class="result anim" aria-label="매주 금요일 20~30명 참석, 임원진 전원. 세션을 설명하는 사람이 교육팀에서 구성원으로 바뀜.">
+          <div class="pop" style="--i:0"><span>매주 금요일 참석</span><b>20~30명</b><small>자발 참여, 임원진 전원</small></div>
+          <div class="pop" style="--i:1"><span>세션을 설명하는 사람</span><b><s>교육팀</s> 구성원</b><small>오래 참여한 임원이 새 구성원에게</small></div>
+        </div>
+        <figure class="media" data-img="kaldibell" hidden>
+          <img alt="커피 평가 세션의 시작을 알리는 칼디의 종">
+          <figcaption>세션 준비가 끝나면 이 종을 울려 구성원들을 부릅니다.</figcaption>
+        </figure>
+        <figure class="media" data-img="cuppingposter" hidden>
+          <img alt="Friday's Cupping Club 포스터. 커피 강물 위로 사람들과 곰, 고양이가 모여 있는 일러스트">
+          <figcaption>AI와 피그마로 직접 만든 커피 평가 세션 포스터입니다.</figcaption>
+        </figure>
+        <figure class="media" data-img="cupping" hidden>
+          <img alt="금요일 커피 평가 세션. 화면에 로스팅 일자별 블렌딩 구성이 띄워져 있고, 구성원들이 서서 커피를 맛보고 있다">
+          <figcaption>로스팅 날짜별 블렌딩 구성을 띄워 두고 함께 맛보는 금요일 세션입니다.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <div class="metric">25명 중 20명</div>
+        <div class="metric-t">버저를 눌러 한 문제 이상 맞힌 교육생</div>
+      </aside>
+      <div>
+        <h3>온보딩의 마지막 날은, 퀴즈쇼로 마무리합니다</h3>
+        <dl class="steps">
+          <dt>의도</dt><dd>신입들이 '재미있게 일하는 회사'라는 인상을 안고 현장으로 가기를 바랐습니다. 교육을 하며 정확한 정보만큼 중요한 것은, 듣는 사람이 듣고 싶게 만드는 일이라는 것을 배웠습니다.</dd>
+          <dt>실행</dt><dd>먼저 누르는 버저 웹앱을 직접 만들었습니다. 진행자가 버저를 열면 교육생 휴대폰의 버튼 색이 바뀌고, 가장 먼저 누른 사람의 이름이 화면에 뜹니다.</dd>
+          <dt>변화</dt><dd>25명이 50문제를 푼 회차에서 20명이 버저를 눌러 한 문제 이상 맞혔습니다.</dd>
+        </dl>
+        <div class="viz anim" aria-label="퀴즈쇼 결과. 25명 중 20명이 버저를 눌러 한 문제 이상 맞혔어요.">
+          <div class="dots big" aria-hidden="true"><i class="pop on" style="--i:0"></i><i class="pop on" style="--i:1"></i><i class="pop on" style="--i:2"></i><i class="pop on" style="--i:3"></i><i class="pop on" style="--i:4"></i><i class="pop on" style="--i:5"></i><i class="pop on" style="--i:6"></i><i class="pop on" style="--i:7"></i><i class="pop on" style="--i:8"></i><i class="pop on" style="--i:9"></i><i class="pop on" style="--i:10"></i><i class="pop on" style="--i:11"></i><i class="pop on" style="--i:12"></i><i class="pop on" style="--i:13"></i><i class="pop on" style="--i:14"></i><i class="pop on" style="--i:15"></i><i class="pop on" style="--i:16"></i><i class="pop on" style="--i:17"></i><i class="pop on" style="--i:18"></i><i class="pop on" style="--i:19"></i><i class="pop" style="--i:20"></i><i class="pop" style="--i:21"></i><i class="pop" style="--i:22"></i><i class="pop" style="--i:23"></i><i class="pop" style="--i:24"></i></div>
+          <p class="vcap">점 하나가 교육생 한 명이에요. 파란 점이 한 문제 이상 맞힌 교육생이에요.</p>
+        </div>
+        <figure class="media" data-img="quizshow" hidden>
+          <img alt="온보딩 퀴즈쇼 진행 화면">
+          <figcaption>온보딩 마지막 날 진행한 퀴즈쇼입니다.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <div class="metric-t">회사 이름에 담긴 가치</div>
+        <div class="metric-t">한 번 전하고 끝내지 않기</div>
+      </aside>
+      <div>
+        <h3>회사 이름의 뜻을, 온보딩 내내 다시 묻습니다</h3>
+        <dl class="steps">
+          <dt>배경</dt><dd>테라로사는 커피가 잘 자라는 붉은 토양이라는 뜻입니다. 산지 중심의 커피를 하는 회사라는 의미가 이름에 담겨 있지만, 신입에게는 매장의 바쁜 업무가 먼저 다가옵니다.</dd>
+          <dt>실행</dt><dd>다음 교육에서는 이름의 뜻을 다시 묻고, 포스 응대 실습에서는 싱글오리진 커피마다 어떤 커피인지 손님에게 설명하듯 답하게 합니다. 온보딩을 마칠 때는 스페셜티 커피 회사의 바리스타로서 어떤 자세를 가질지 직접 적게 합니다.</dd>
+          <dt>변화</dt><dd>온보딩을 마치며 쓴 글에서 신입들은 공통적으로 산지에 대한 이해를 이야기합니다.</dd>
+        </dl>
+        <div class="viz anim" aria-label="가치를 반복하는 흐름. 전하기, 다시 묻기, 말해 보기, 적어 보기.">
+          <ol class="chain" aria-hidden="true">
+            <li class="pop" style="--i:0"><b>전하기</b>온보딩 곳곳의 산지와 산지 사람들 이야기</li>
+            <li class="pop" style="--i:1"><b>다시 묻기</b>다음 교육에서 '테라로사'의 뜻</li>
+            <li class="pop" style="--i:2"><b>말해 보기</b>포스 응대 실습에서 싱글오리진 설명</li>
+            <li class="pop" style="--i:3"><b>적어 보기</b>온보딩 마지막, 스페셜티 바리스타의 자세</li>
+          </ol>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 04 콘텐츠와 카피 -->
+<section class="area" id="content">
+  <div class="wrap">
+    <div class="area-head">
+      <h2><small>04 콘텐츠와 카피</small>제목만 보고도 열어 보게</h2>
+      <p class="jd">교육과 콘텐츠의 매력을 빠르게 파악하고, 팀원들의 눈높이에 맞춘 흡인력 있는 카피와 메시지로 전달할 수 있는 분. 뉴스레터, 웹자보, 숏폼 영상 등 사내 홍보 콘텐츠를 직접 기획·제작해 본 경험.</p>
+    </div>
+
+    <article class="case">
+      <aside>
+        <div class="metric">5호</div>
+        <div class="metric-t">사내 소식지 발행. 제목은 직접 짓고, 교육 리포트와 캘린더를 함께 전달</div>
+      </aside>
+      <div>
+        <h3>설거지 사이에서도, 우리가 왜 커피를 하는지 잊지 않게</h3>
+        <dl class="steps">
+          <dt>배경</dt><dd>매장에서 하루를 보내다 보면 설거지와 테이블 정리, 정해진 레시피를 반복하는 데 손이 먼저 익고, 우리가 스페셜티 커피라는 하나의 목표를 향해 달리고 있다는 사실은 쉽게 흐려집니다.</dd>
+          <dt>실행</dt><dd>커피에 대한 관심을 다시 깨우는 사내 소식지를 직접 기획하고 휴대폰으로 여는 웹으로 발행합니다. 교육 리포트와 다음 달 교육 캘린더도 함께 전하지만, 호마다 맨 앞에는 궁금해지는 이야기를 한 편씩 둡니다. 두 호에 한 번은 서비스 전문 팀원이 쓴 아티클을 함께 싣습니다.</dd>
+          <dt>제목</dt><dd>제목은 제가 직접 짓습니다. 수료 인원과 일정만 나열하면 아무도 열지 않기 때문에, 제목만 보고도 열어 보고 싶게 만드는 것이 목표입니다.</dd>
+        </dl>
+        <div class="viz anim" aria-label="사내 소식지 제목 예시">
+          <ol class="chain" aria-hidden="true">
+            <li class="pop" style="--i:0"><b>VOL. 26-1</b>"사과와 오렌지를 비교하지 마라" CoE가 심판대를 셋으로 쪼갠 이유</li>
+            <li class="pop" style="--i:1"><b>VOL. 26-2</b>이름에 담긴 산지의 무게, 우리가 커피의 이름을 길게 부르게 된 이유</li>
+          </ol>
+          <p class="vcap">제목 아래에는 그 기간의 교육 리포트(수료 인원)와 다음 달 교육 캘린더가 이어져요.</p>
+        </div>
+        <figure class="media" data-img="newsletter" hidden>
+          <img alt="사내 소식지 발행 목록 화면. 호마다 제목과 교육 리포트, 교육 캘린더 요약이 있다">
+          <figcaption>휴대폰으로 여는 사내 소식지의 발행 목록입니다.</figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article class="case">
+      <aside>
+        <div class="metric">29편</div>
+        <div class="metric-t">교육 영상, 2025~2026년 (베이커리팀 의뢰 10편 포함)</div>
+      </aside>
+      <div>
+        <h3>영상 편집은 처음이었지만, 교육이 끝난 뒤에도 남는 콘텐츠를 만듭니다</h3>
+        <dl class="steps">
+          <dt>영상</dt><dd>Premiere Pro를 독학해 실습 영상을 직접 기획, 촬영, 편집합니다. 다른 팀의 의뢰로 베이커리 직무 영상도 만들었고, 2026년 회사 시무식 영상도 제작했습니다.</dd>
+          <dt>매뉴얼</dt><dd>부서마다 다른 말로 전해지던 브랜드 가치와 점포 기준을 298쪽 브랜드 매뉴얼북 한 권으로 정리했습니다.</dd>
+        </dl>
+        <div class="viz anim" aria-label="교육 영상 2025년 12편, 2026년 17편(베이커리팀 의뢰 10편 포함).">
+          <div class="row" aria-hidden="true"><span>2025</span><div class="hbar"><i class="grow-x" style="width:70.6%"></i></div><b>12편</b></div>
+          <div class="row" aria-hidden="true"><span>2026</span><div class="hbar"><i class="grow-x on" style="width:41.2%;--i:2"></i><i class="grow-x on2" style="width:58.8%;--i:4"></i></div><b class="on">17편</b></div>
+          <p class="vcap">2026년 막대의 옅은 부분이 베이커리팀 의뢰로 만든 10편이에요.</p>
+        </div>
+        <figure class="media" data-video="jobvideo" hidden>
+          <video muted loop playsinline autoplay preload="metadata" aria-label="직무 교육 실습 영상의 한 장면"></video>
+          <figcaption>기획, 촬영, 편집까지 직접 만든 실습 영상의 한 장면입니다.</figcaption>
+        </figure>
+        <figure class="media" data-img="manual" hidden>
+          <img alt="298쪽 브랜드 매뉴얼북 실물">
+          <figcaption>298쪽 브랜드 매뉴얼북 실물입니다.</figcaption>
+        </figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="area-head">
+      <h2><small>이런 분과 함께하고 싶어요</small>운영의 뼈대를 단단히, 사람과는 편안하게</h2>
+      <p class="jd">다양한 이해관계자와 편안하고 유연하게 소통하며 신뢰를 쌓는 분, 화려한 기획 이전에 단단한 운영 실무를 성실하게 해내는 분, 금융 도메인에 관심이 많은 분</p>
+    </div>
+    <div class="how-grid two">
+      <div>
+        <h3>반대하는 사람부터 만납니다</h3>
+        <p>개편된 교육 일정을 따르지 않던 현장 리더들을 1:1로 만나 설득했고, 그들의 목소리를 반영해 설계를 고쳤습니다. 입사 후 신입들이 본사에 묻고 싶은 것이 생기면 교육팀을 찾고, 저는 그 질문을 맞는 부서로 연결합니다.</p>
+      </div>
+      <div>
+        <h3>제 일이 늘어나는 안도 먼저 말합니다</h3>
+        <p>교육 사이클을 월 2회로 늘리자고 먼저 제안한 것도, 그만큼 늘어난 운영을 지금 직접 맡고 있는 것도 저입니다. 교육장 세팅부터 식사 예약, 결과 정리까지 처음부터 끝까지 챙깁니다.</p>
+      </div>
+      <div>
+        <h3>필요한 도구는 직접 배워서 만듭니다</h3>
+        <p>영상이 필요하면 편집을 독학했고, 도구가 없으면 AI로 만들었습니다. 제작 과정은 'AI로 코딩하기' 매뉴얼로 정리해 공유했고, 동료와 다른 팀 구성원도 이 매뉴얼을 따라 자기 업무 도구를 만들었습니다.</p>
+      </div>
+      <div>
+        <h3>어려운 것을 쉽게 만드는 방식에 끌립니다</h3>
+        <p>투자는 적은 금액으로 직접 해 본 정도입니다. 다른 증권 앱에서는 어디를 눌러야 할지 몰라 전문가를 기준으로 만들어졌다고 느꼈는데, 토스증권은 기능마다 이유가 납득이 갔고, 안 되는 일이 있으면 왜 안 되는지 바로 설명해 줬습니다. 이 방식을 팀원들의 교육에서도 함께 만들고 싶습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="end" id="contact">
+  <div class="mosaic" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="rise" style="--r:0">살아 있는 조직의 한 세포로, 운영과 아이디어를 함께 해내겠습니다.</h2>
+    <p class="rise" style="--r:1">토스를 보면 살아 있는 유기체가 떠오릅니다. 한 사람의 몸이 수많은 세포가 모여 이루어지듯, 구성원 한 명 한 명이 스스로 생각하고 움직이고, 그 성장이 모여 회사가 함께 자랍니다. 그렇다고 가볍게 떠다니는 조직도 아닙니다. 반복되는 운영은 운영대로 단단히 해내는 중력이 있고, 그 위에서 끊임없이 의견을 내고 서로 배웁니다.</p>
+    <p class="rise" style="--r:2;margin-top:14px">저도 그런 세포가 되고 싶습니다. 필수 교육은 마감 전에 누가 남았는지 바로 보이는 명부로 마지막 한 명까지 챙기고, 육성 프로그램은 만족도 결과를 교육 당일 정리해 다음 회차로 넘기겠습니다. 그리고 교육 안내 하나도 팀원이 열어 보고 싶은 메시지로 만들겠습니다.</p>
+    <div class="contact rise" style="--r:3">
+      <a href="mailto:bobsemi@me.com">bobsemi@me.com</a>
+      <a href="tel:01031021691">010-3102-1691</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+(function(){
+  /* 사진과 영상: index.html과 같은 폴더, media 폴더, 토스 포트폴리오의 media 폴더 순서로 찾고, 있을 때만 보여줍니다 */
+  var bases = ['', 'media/', '../toss/media/'];
+  var imgExts = ['png','jpg','jpeg','webp','PNG','JPG','JPEG'];
+  var vidExts = ['mp4','mov','webm','MP4','MOV'];
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function seek(fig, el, name, exts, evt){
+    var list = [];
+    bases.forEach(function(b){ exts.forEach(function(e){ list.push(b + name + '.' + e); }); });
+    var i = 0;
+    function next(){ if (i < list.length) el.src = list[i++]; }
+    el.addEventListener(evt, function(){ fig.hidden = false; });
+    el.addEventListener('error', next);
+    next();
+  }
+  document.querySelectorAll('figure.media[data-img]').forEach(function(fig){
+    seek(fig, fig.querySelector('img'), fig.getAttribute('data-img'), imgExts, 'load');
+  });
+  document.querySelectorAll('figure.media[data-video]').forEach(function(fig){
+    var v = fig.querySelector('video');
+    if (reduce){ v.removeAttribute('autoplay'); v.controls = true; }
+    seek(fig, v, fig.getAttribute('data-video'), vidExts, 'loadeddata');
+  });
+})();
+</script>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 그래프: 화면 아래에 있으면 바닥, 화면 안이면 제자리, 위로 지나가면 천장 */
+  var vis = document.querySelectorAll('.anim');
+  function place(el, inView){
+    el.classList.remove('below','above','in');
+    if (inView) { el.classList.add('in'); return; }
+    var r = el.getBoundingClientRect();
+    el.classList.add(r.top > window.innerHeight / 2 ? 'below' : 'above');
+  }
+  if (reduce || !('IntersectionObserver' in window)) {
+    Array.prototype.forEach.call(vis, function(el){ el.classList.add('in'); });
+  } else {
+    Array.prototype.forEach.call(vis, function(el){ place(el, false); });
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ place(e.target, e.isIntersecting); });
+    }, {rootMargin:'-12% 0px -12% 0px', threshold:0});
+    Array.prototype.forEach.call(vis, function(el){ io.observe(el); });
+  }
+
+  /* 제목이 화면에 들어오면 한 글자씩 나타나요 */
+  var heads = document.querySelectorAll('h1, .area-head h2');
+  Array.prototype.forEach.call(heads, function(h){
+    h.setAttribute('aria-label', h.textContent);
+    var n = 0;
+    Array.prototype.slice.call(h.childNodes).forEach(function(node){
+      if (node.nodeType !== 3) { if (node.setAttribute) node.setAttribute('aria-hidden','true'); return; }
+      var frag = document.createDocumentFragment();
+      node.textContent.split(/(\s+)/).forEach(function(part){
+        if (!part) return;
+        if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+        var w = document.createElement('span');
+        w.className = 'w'; w.setAttribute('aria-hidden','true');
+        Array.prototype.forEach.call(part, function(ch){
+          var sp = document.createElement('span');
+          sp.className = 'ch'; sp.style.setProperty('--i', n++); sp.textContent = ch; w.appendChild(sp);
+        });
+        frag.appendChild(w);
+      });
+      node.parentNode.replaceChild(frag, node);
+    });
+    h.classList.add('rv');
+  });
+  if (reduce || !('IntersectionObserver' in window)){
+    Array.prototype.forEach.call(heads, function(h){ h.classList.add('in'); });
+  } else {
+    var hio = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); hio.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -12% 0px'});
+    Array.prototype.forEach.call(heads, function(h){ hio.observe(h); });
+  }
+
+  /* 마무리: 까만 배경에 파란 모자이크가 아래부터 차오르고, 글자가 아래에서 올라와요 */
+  (function(){
+    var end = document.getElementById('contact');
+    var box = end.querySelector('.mosaic');
+    var rises = end.querySelectorAll('.rise');
+    var tiles = [], last = -1;
+    function build(){
+      var w = end.offsetWidth, h = end.offsetHeight;
+      var W = w < 600 ? 36 : 56, step = W / 2;
+      var cols = Math.ceil(w / W), rows = Math.ceil(h / step) + 2;
+      box.innerHTML = ''; tiles = [];
+      for (var r = 0; r < rows; r++){
+        for (var c = 0; c < cols; c++){
+          var t = document.createElement('i');
+          t.style.width = W + 'px'; t.style.height = W + 'px';
+          t.style.left = (c * W) + 'px'; t.style.top = (r * step - step) + 'px';
+          var fromBottom = (rows - 1 - r) / Math.max(rows - 1, 1);
+          t._at = fromBottom * 0.8 + Math.random() * 0.14;
+          box.appendChild(t); tiles.push(t);
+        }
+      }
+      last = -1; update();
+    }
+    function progress(){
+      var vh = window.innerHeight;
+      var top = end.getBoundingClientRect().top;
+      return Math.max(0, Math.min(1, (vh - top) / (vh * 0.85)));
+    }
+    function update(){
+      var pr = reduce ? 1 : progress();
+      var key = Math.round(pr * 200);
+      if (key === last) return; last = key;
+      for (var i = 0; i < tiles.length; i++){
+        var on = pr >= tiles[i]._at;
+        if (on !== tiles[i]._on){ tiles[i]._on = on; tiles[i].classList.toggle('on', on); }
+      }
+      end.classList.toggle('full', pr >= 0.97);
+      Array.prototype.forEach.call(rises, function(el){
+        var at = 0.62 + (+el.style.getPropertyValue('--r') || 0) * 0.08;
+        el.classList.toggle('up', pr >= at);
+      });
+    }
+    var tick = false;
+    window.addEventListener('scroll', function(){ if (tick) return; tick = true; requestAnimationFrame(function(){ tick = false; update(); }); }, {passive:true});
+    var rt;
+    window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(build, 150); });
+    build();
+  })();
+})();
+</script>
+</body>
+</html>
