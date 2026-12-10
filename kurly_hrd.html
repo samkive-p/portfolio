@@ -85,14 +85,18 @@ figcaption{font-size:13px;color:var(--sub);margin-top:8px}
 .end{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:96px 0 112px;background:#111216;color:#fff}
 .end .wrap{position:relative;z-index:1;width:100%}
 .mosaic{position:absolute;inset:0;pointer-events:none}
-.mosaic i{position:absolute;display:block;background:#5F0080;clip-path:polygon(50% 0,100% 50%,100% 100%,50% 50%,0 100%,0 50%);opacity:0;transform:translateY(40%);transition:opacity .4s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
-.mosaic i.on{opacity:1;transform:none}
+.mosaic i{position:absolute;display:block;border-radius:3px;opacity:0;transform:translate(var(--x,0),var(--y,40px)) rotate(var(--r,0deg)) scale(.6);transition:opacity .5s ease,transform .8s cubic-bezier(.2,.8,.2,1),background-color .7s ease var(--d,0s),border-radius .7s ease var(--d,0s)}
+.mosaic i.on{opacity:1;transform:scale(.9)}
+.mosaic.unify i{background:var(--u,#5F0080)!important;border-radius:0;transform:scale(1.04)}
 .end{transition:background-color .6s ease}
 .end.full{background:#5F0080}
 .end h2{font-size:clamp(26px,3.8vw,40px);letter-spacing:-0.025em;line-height:1.36;margin:0 0 24px;max-width:24ch;color:#fff}
 .end p{color:rgba(255,255,255,.86);max-width:44em}
 .js .rise{opacity:0;transform:translateY(56px);transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 .js .rise.up{opacity:1;transform:none}
+.why{margin-top:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.28);max-width:44em}
+.why b{display:block;font-size:14px;letter-spacing:.02em;color:#fff;margin-bottom:8px}
+.end .why p{font-size:15px;color:rgba(255,255,255,.8);margin:0 0 10px}
 .contact{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px 28px;font-weight:600}
 .contact a{text-decoration:none;border-bottom:1.5px solid rgba(255,255,255,.7);color:#fff}
 
@@ -196,7 +200,7 @@ figcaption{font-size:13px;color:var(--sub);margin-top:8px}
 }
 @media (prefers-reduced-motion:reduce){
   .js .rise{opacity:1;transform:none;transition:none}
-  .mosaic i{opacity:1;transform:none;transition:none}
+  .mosaic i{opacity:1;transform:none;transition:none;background:var(--u,#5F0080)!important}
   .end{background:#5F0080}
   .js .anim .pop,.js .anim .grow-y,.js .anim .grow-x{transition:none!important;transform:none!important;opacity:revert!important}
   .rv .ch{opacity:1;filter:none;transform:none;transition:none}
@@ -211,7 +215,7 @@ figcaption{font-size:13px;color:var(--sub);margin-top:8px}
     <nav aria-label="섹션">
       <a href="#ax">AX 조직개발·변화관리</a>
       <a href="#ld">학습개발</a>
-      <a href="#how">일하는 방식</a>
+      <a href="#how">핵심가치</a>
       <a href="#contact">연락처</a>
     </nav>
   </div>
@@ -493,14 +497,14 @@ figcaption{font-size:13px;color:var(--sub);margin-top:8px}
 <section class="how" id="how">
   <div class="wrap">
     <div class="area-head">
-      <h2><small>일하는 방식</small>진단하고, 데이터로 확인하고, 직접 실행합니다</h2>
-      <p class="jd">사례들에 공통으로 드러나는 네 가지입니다.</p>
+      <h2><small>컬리의 핵심가치</small>제가 일해 온 방식이 컬리의 가치와 닿는 곳</h2>
+      <p class="jd">앞의 사례들을 컬리의 핵심가치로 다시 묶었습니다.</p>
     </div>
     <div class="how-grid two" style="margin-top:28px">
-      <div><h3>원인부터 진단합니다</h3><p>의견이 안 나오는 분위기는 호칭에서, 반복되는 감점은 교육과 점검 기준의 차이에서, 현장 저항은 품질 불안과 지나치게 촘촘한 커리큘럼에서 원인을 찾았습니다.</p></div>
-      <div><h3>현업 데이터로 효과를 확인합니다</h3><p>만족도에서 멈추지 않고 현장 리더의 직무 투입 시기, 품질 점검 등급, 교육 이력 명부의 이수율처럼 현업에서 나오는 숫자로 교육이 실제로 작동했는지 확인합니다.</p></div>
-      <div><h3>AI를 매일 씁니다</h3><p>웹앱과 대시보드를 만들고, 기록을 데이터로 바꾸고, 문서를 구조화하는 데 AI를 일상적으로 씁니다. 그리고 동료가 직접 써 볼 수 있도록 방법을 매뉴얼로 남깁니다.</p></div>
-      <div><h3>빠르게 시도하고, 바로 고칩니다</h3><p>현장 리더가 따르지 않자 날짜 단위 커리큘럼을 범위와 순서만 남기도록 바로 고쳤고, 긴장만 키우던 실습 테스트는 없앴고, 감점이 반복되던 품질 교육은 강사를 바꿨습니다. 완벽한 계획보다 작게 실행하고 반응을 보며 고치는 방식을 씁니다.</p></div>
+      <div><h3>Something Better</h3><p>최대 1년이 걸리던 온보딩을 평균 4개월로 다시 설계했고, 4시간 걸리던 평가표 작성을 AI로 30분으로 줄였습니다. 긴장만 키우던 실습 테스트는 없애고 실습 기록으로 평가하는 더 나은 방식으로 바꿨습니다.</p></div>
+      <div><h3>Tenacity</h3><p>공지로 끝난 님 호칭을 4년 동안 붙잡아 전 현장에 정착시켰습니다. 교육 직후에도 같은 감점이 반복되자, 교육과 점검의 기준이 어긋난 지점까지 파고들어 품질 C등급 이하 매장을 약 70%에서 약 30%로 줄였습니다.</p></div>
+      <div><h3>Integrity</h3><p>"부족하면 직접 가서 추가 교육하겠다"는 약속을 실제 출동으로 지켜, 가장 부정적이던 현장 리더의 신뢰를 얻었습니다. 전후를 정량적으로 조사하지 못한 프로젝트는 그 아쉬움까지 솔직하게 기록하고 다음 기준으로 삼습니다.</p></div>
+      <div><h3>Diversity</h3><p>경력 편차가 큰 실습은 한 명씩 맞춰 코칭하고, 회사 PC가 없는 현장직을 위해 도구를 휴대폰 기준으로 설계했습니다. 기획부터 함께하고 싶다는 동료의 반발은 누구나 직접 만들어 볼 수 있는 방법으로 바꿔 받아들였습니다.</p></div>
     </div>
     <div class="study">
       <h3>조직문화를 이론으로 다시 봅니다</h3>
@@ -518,7 +522,12 @@ figcaption{font-size:13px;color:var(--sub);margin-top:8px}
     <h2 class="rise" style="--r:0">서로 다른 나무를 잇는 균근처럼 일합니다.</h2>
     <p class="rise" style="--r:1">자작나무와 전나무는 계절을 나눠 양분을 만들고, 땅속의 균근이 두 나무 사이로 그 양분이 오가는 길이 되어 줍니다. 균근은 눈에 띄지 않지만, 덕분에 나무들은 각자 가장 잘하는 계절에 집중하며 함께 자랍니다.</p>
     <p class="rise" style="--r:2;margin-top:14px">저는 본사와 현장, 리더와 신입, 서로 다른 언어를 쓰던 부서 사이에서 그런 길을 내 왔습니다. AI로 일하는 방식이 바뀌는 지금, 컬리의 구성원과 리더가 새로운 방식에 함께 닿을 수 있도록 학습과 문화를 잇는 일을 하고 싶습니다.</p>
-    <div class="contact rise" style="--r:3">
+    <div class="why rise" style="--r:3">
+      <b>이 화면을 이렇게 만든 이유</b>
+      <p>컬리의 핵심가치를 읽으며 다섯 가지 중 두 가지가 조화와 포용에 닿아 있다는 점이 눈에 들어왔습니다. 서로의 다름을 존중하고 포용하는 Diversity, 모든 이해관계자와 함께 자라는 Sustainability입니다. 그래서 마지막 화면은 서로 다른 색의 네모들이 저마다의 자리에서 모여들어, 틈 없이 이어진 하나의 컬리 보라가 되도록 만들었습니다. 멀리서 보면 하나의 색이지만, 가까이 보면 네모마다 조금씩 다른 보라가 그대로 남아 있습니다.</p>
+      <p>균근이 하는 일도 이와 같습니다. 균근은 나무들을 하나로 만들지 않고, 각자의 나무로 자라게 두면서 그 사이를 잇습니다. 직군도, 일하는 장소도, 익숙한 언어도 다른 구성원이 각자의 색을 가진 채 하나의 컬리로 일할 수 있도록, 그 사이를 잇는 사람이 되겠습니다.</p>
+    </div>
+    <div class="contact rise" style="--r:4">
       <a href="mailto:bobsemi@me.com">bobsemi@me.com</a>
       <a href="tel:01031021691">010-3102-1691</a>
     </div>
@@ -609,7 +618,7 @@ figcaption{font-size:13px;color:var(--sub);margin-top:8px}
     Array.prototype.forEach.call(heads, function(h){ hio.observe(h); });
   }
 
-  /* 마무리: 까만 배경에 보라 모자이크가 아래부터 차오르고, 글자가 아래에서 올라와요 */
+  /* 마무리: 까만 배경에 여러 색 네모가 흩어진 곳에서 모여들고, 다 모이면 하나의 컬리 보라로 바뀌어요, 글자가 아래에서 올라와요 */
   (function(){
     var end = document.getElementById('contact');
     var box = end.querySelector('.mosaic');
@@ -617,16 +626,23 @@ figcaption{font-size:13px;color:var(--sub);margin-top:8px}
     var tiles = [], last = -1;
     function build(){
       var w = end.offsetWidth, h = end.offsetHeight;
-      var W = w < 600 ? 36 : 56, step = W / 2;
-      var cols = Math.ceil(w / W), rows = Math.ceil(h / step) + 2;
+      var W = w < 600 ? 32 : 48;
+      var cols = Math.ceil(w / W), rows = Math.ceil(h / W) + 1;
+      var colors = ['#5F0080','#7B2FA6','#9C4DCC','#C58BE0','#E9D5F3','#F3A6C8','#FFD36E','#9ED8B5','#8FC1E8','#FF9E7A'];
       box.innerHTML = ''; tiles = [];
       for (var r = 0; r < rows; r++){
         for (var c = 0; c < cols; c++){
           var t = document.createElement('i');
           t.style.width = W + 'px'; t.style.height = W + 'px';
-          t.style.left = (c * W) + 'px'; t.style.top = (r * step - step) + 'px';
+          t.style.left = (c * W) + 'px'; t.style.top = (r * W) + 'px';
+          t.style.background = colors[Math.floor(Math.random() * colors.length)];
+          t.style.setProperty('--x', Math.round((Math.random() - .5) * 160) + 'px');
+          t.style.setProperty('--y', Math.round(60 + Math.random() * 140) + 'px');
+          t.style.setProperty('--r', Math.round((Math.random() - .5) * 90) + 'deg');
+          t.style.setProperty('--d', (Math.random() * .5).toFixed(2) + 's');
+          t.style.setProperty('--u', 'hsl(' + (281 + Math.random() * 8).toFixed(1) + ',100%,' + (22.5 + Math.random() * 6).toFixed(1) + '%)');
           var fromBottom = (rows - 1 - r) / Math.max(rows - 1, 1);
-          t._at = fromBottom * 0.8 + Math.random() * 0.14;
+          t._at = fromBottom * 0.7 + Math.random() * 0.2;
           box.appendChild(t); tiles.push(t);
         }
       }
@@ -645,9 +661,10 @@ figcaption{font-size:13px;color:var(--sub);margin-top:8px}
         var on = pr >= tiles[i]._at;
         if (on !== tiles[i]._on){ tiles[i]._on = on; tiles[i].classList.toggle('on', on); }
       }
-      end.classList.toggle('full', pr >= 0.97);
+      box.classList.toggle('unify', pr >= 0.95);
+      end.classList.toggle('full', pr >= 0.99);
       Array.prototype.forEach.call(rises, function(el){
-        var at = 0.62 + (+el.style.getPropertyValue('--r') || 0) * 0.08;
+        var at = 0.96 + (+el.style.getPropertyValue('--r') || 0) * 0.008;
         el.classList.toggle('up', pr >= at);
       });
     }
